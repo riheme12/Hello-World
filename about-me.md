@@ -1,0 +1,11 @@
+-**Nom** : mhemdi
+-**Role** : Etudiant/Développeur
+-**Date** :
+-Git et GitHub
+-Développement web
+-Collaboration en équipe
+-[x] Cloner un repository
+-[x] Créer une branche  
+-[x] Faire des modifications
+-[] Créer une Pull Request 
+-[] Merger les changements
